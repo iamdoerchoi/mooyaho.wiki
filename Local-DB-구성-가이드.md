@@ -55,3 +55,6 @@ DB_PASSWORD = '<password>'
 DB_HOST = '127.0.0.1'
 ```
 위와 같이 변경하고 나머지는 동일하다
+
+### 참고
+[Docker를 이용하여 MySQL 설치하고 접속하기](https://happymemoryies.tistory.com/68)
