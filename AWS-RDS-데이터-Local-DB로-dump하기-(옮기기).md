@@ -33,3 +33,6 @@ $ mysqldump -u local_user_name -p local_db < dump.sql
 
 ### 마무리
 로컬 DB에 들어간 데이터를 확인 후 개발을 하면 된다 :)
+
+### 참고
+[AWS RDS dump하기](https://velog.io/@prayme/AWS-RDS-dump%ED%95%98%EA%B8%B0)
