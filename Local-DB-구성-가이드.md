@@ -1,7 +1,7 @@
 # 개요
 웹어플리케이션을 개발할 때 DB를 사용한다면 Local 환경을 구성하여 개발하는 것이 좋다.
 
-우리는 local에 직접 DB를 설치하지 않고 Docker image로 container를 만들어 local DB를 구성하도록 하겠습니다.
+우리는 local에 직접 DB를 설치하지 않고 Docker image로 container를 만들어 local DB를 구성하도록 하겠다.
 
 # 환경 구축
 ## 1. Docker 설치
