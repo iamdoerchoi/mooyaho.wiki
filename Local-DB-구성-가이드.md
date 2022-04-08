@@ -56,5 +56,10 @@ DB_HOST = '127.0.0.1'
 ```
 위와 같이 변경하고 나머지는 동일하다
 
+# 이후 해야 할 일
+1. migrate 및 데이터 dump 할 데이터베이스 생성 - query `CREATE DATABASE mooyaho`
+2. `python manage.py makemigrations`
+3. `python manage.py migrate`
+
 ### 참고
 [Docker를 이용하여 MySQL 설치하고 접속하기](https://happymemoryies.tistory.com/68)
